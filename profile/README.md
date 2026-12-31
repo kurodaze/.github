@@ -8,6 +8,8 @@ KuroDaze builds efficient software within the Linux ecosystem, lean on resources
 
 **[musicart](https://github.com/kurodaze/musicart)**: Self-hosted Discord music bot. Runs several bots in one process and plays YouTube and Spotify links in the best audio quality available, with EQ presets or your own EQ.
 
+**[drwze](https://github.com/kurodaze/drwze)**: Minimal CPU and GPU clock controller for Android gaming devices. Locks CPU and GPU frequencies with presets, a floating power overlay, and hardware telemetry, working without root on AYN and Retroid handhelds or with root elsewhere.
+
 ## Community
 
 We're on [Discord](https://discord.gg/AFKXwNnT6V).
